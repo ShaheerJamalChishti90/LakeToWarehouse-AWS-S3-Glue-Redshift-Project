@@ -26,24 +26,6 @@ The data flow follows a "Lake-House" pattern, moving from raw storage to a curat
 * **Infrastructure as Code:** AWS CloudFormation (optional)
 * **Language:** Python (PySpark, Boto3), SQL
 
-## Repository Structure
-
-```text
-lake-to-warehouse-pipeline/
-├── etl_jobs/
-│   └── glue_transform_job.py      # PySpark logic for data cleaning
-├── infrastructure/
-│   └── cloudformation_template.yaml # AWS resource definitions
-├── scripts/
-│   └── snowflake_setup.sql        # SQL to create DB, Schema, and Stages
-├── data/
-│   └── sample_data/               # Sample CSVs for testing
-├── config/
-│   └── glue_workflow_config.json  # Workflow dependency definitions
-└── README.md                      # Project documentation
-
-```
-
 ## Prerequisites
 
 * AWS Account with permissions for Glue, S3, Athena, and IAM.
